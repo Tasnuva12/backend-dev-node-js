@@ -1,8 +1,11 @@
-const greeting: string = "Hello from TypeScript + Node.js!";
-console.log(greeting);
+import path from 'path';
+import fs from 'fs';
 
-const add = (a: number, b: number): number => {
-  return a + b;
-};
+const file = process.argv(2);
+if (!file) {
+  console.error('Please provide a file path as an argument.');
+  process.exit(1);
+}
+const filePath = path.resolve(file);
 
-console.log("2 + 3 =", add(2, 3));
+
