@@ -1,11 +1,13 @@
-import path from 'path';
-import fs from 'fs';
+import express from "express";
 
-const file = process.argv(2);
-if (!file) {
-  console.error('Please provide a file path as an argument.');
-  process.exit(1);
-}
-const filePath = path.resolve(file);
+const app = express();
 
+// Root route
+app.get("/", (req, res) => {
+  res.send("Hello from TypeScript + Express!");
+});
 
+// Server start
+app.listen(8000, () => {
+  console.log("Server is running at http://localhost:8000");
+});

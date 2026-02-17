@@ -1,9 +1,15 @@
 "use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-const greeting = "Hello from TypeScript + Node.js!";
-console.log(greeting);
-const add = (a, b) => {
-    return a + b;
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
 };
-console.log("2 + 3 =", add(2, 3));
-//# sourceMappingURL=index.js.map
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = __importDefault(require("express"));
+const app = (0, express_1.default)();
+// Root route
+app.get("/", (req, res) => {
+    res.send("Hello from TypeScript + Express!");
+});
+// Server start
+app.listen(8000, () => {
+    console.log("Server is running at http://localhost:8000");
+});
