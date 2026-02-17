@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Tasnuva Mehnaz",
+      "email": "tasnuva@iut-dhaka.edu",
+      "role": "Developer"
+    },
+    {
+      "id": 2,
+      "name": "Ahmed Khan",
+      "email": "ahmed@example.com",
+      "role": "Designer"
+    },
+    {
+      "id": 3,
+      "name": "Fatima Rahman",
+      "email": "fatima@example.com",
+      "role": "Manager"
+    }
+  ],
+  "metadata": {
+    "total": 3,
+    "lastUpdated": "2025-02-17"
+  }
+}
